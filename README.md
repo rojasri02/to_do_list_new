@@ -166,22 +166,22 @@ Add actual application screenshots to the `screenshots/` folder and update the i
 ![Splash Screen](screenshots/splash screen.png)
 
 ### 2. Home Dashboard
-![Home Dashboard](screenshots/home.png)
+![Home Dashboard](screenshots/Home dashboard.png)
 
 ### 3. Add Task Screen
-![Add Task Screen](screenshots/add_task.png)
+![Add Task Screen](screenshots/Add task screen.png)
 
 ### 4. Task Details Screen
-![Task Details Screen](screenshots/task_details.png)
+![Task Details Screen](screenshots/Task details screen.png)
 
 ### 5. Calendar Screen
-![Calendar Screen](screenshots/calendar.png)
+![Calendar Screen](screenshots/calender screen.png)
 
 ### 6. Achievements Screen
-![Achievements Screen](screenshots/achievements.png)
+![Achievements Screen](screenshots/achievements screen.png)
 
 ### 7. Settings Screen
-![Settings Screen](screenshots/settings.png)
+![Settings Screen](screenshots/settings screen.png)
 
 ## 📂 Project Structure
 
