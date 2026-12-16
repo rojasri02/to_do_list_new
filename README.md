@@ -163,26 +163,25 @@ DailyDoo is planned around eight main screens with a consistent cute 3D clay-sty
 Add actual application screenshots to the `screenshots/` folder and update the image paths below.
 
 ### 1. Splash Screen
-![Splash Screen](screenshots/splash screen.png)
+![Splash Screen](screenshots/splash.png)
 
 ### 2. Home Dashboard
-![Home Dashboard](screenshots/Home dashboard.png)
+![Home Dashboard](screenshots/home.png)
 
 ### 3. Add Task Screen
-![Add Task Screen](screenshots/Add task screen.png)
+![Add Task](screenshots/add_task.png)
 
-### 4. Task Details Screen
-![Task Details Screen](screenshots/Task details screen.png)
+### 4. Task Details
+![Task Details](screenshots/task_details.png)
 
 ### 5. Calendar Screen
-![Calendar Screen](screenshots/calender screen.png)
+![Calendar](screenshots/calendar.png)
 
 ### 6. Achievements Screen
-![Achievements Screen](screenshots/achievements screen.png)
+![Achievements](screenshots/achievements.png)
 
 ### 7. Settings Screen
-![Settings Screen](screenshots/settings screen.png)
-
+![Settings](screenshots/settings.png)
 ## 📂 Project Structure
 
 ```text
